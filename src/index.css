@@ -1,0 +1,85 @@
+/* PLATFORM DESIGN DNA: this site's look was designed in its first build and lives in the tokens below. Keep it when changing things later, unless the user asks for another look. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 38 35% 96%;
+    --foreground: 21 24% 15%;
+    --card: 40 40% 99%;
+    --card-foreground: 21 24% 15%;
+    --popover: 40 40% 99%;
+    --popover-foreground: 21 24% 15%;
+    --primary: 152 38% 29%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 20 37% 88%;
+    --secondary-foreground: 21 24% 15%;
+    --muted: 35 26% 91%;
+    --muted-foreground: 21 12% 38%;
+    --accent: 18 43% 88%;
+    --accent-foreground: 21 24% 15%;
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 152 56% 34%;
+    --success-foreground: 0 0% 100%;
+    --border: 28 20% 83%;
+    --input: 28 20% 83%;
+    --ring: 152 38% 29%;
+    --radius: 0.8rem;
+    --font-sans: 'DM Sans', sans-serif;
+    --font-display: 'Manrope', sans-serif;
+    --sidebar-background: 38 35% 96%;
+    --sidebar-foreground: 21 24% 15%;
+    --sidebar-primary: 202 43% 34%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 20 37% 88%;
+    --sidebar-accent-foreground: 21 24% 15%;
+    --sidebar-border: 28 20% 83%;
+    --sidebar-ring: 202 43% 34%;
+  }
+  .dark {
+    --background: 22 20% 10%;
+    --foreground: 38 25% 94%;
+    --card: 22 18% 14%;
+    --card-foreground: 38 25% 94%;
+    --popover: 22 18% 14%;
+    --popover-foreground: 38 25% 94%;
+    --primary: 152 45% 58%;
+    --primary-foreground: 22 20% 10%;
+    --secondary: 22 16% 22%;
+    --secondary-foreground: 38 25% 94%;
+    --muted: 22 16% 20%;
+    --muted-foreground: 30 12% 70%;
+    --accent: 18 24% 25%;
+    --accent-foreground: 38 25% 94%;
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 152 50% 44%;
+    --success-foreground: 0 0% 100%;
+    --border: 22 14% 28%;
+    --input: 22 14% 28%;
+    --ring: 152 45% 58%;
+    --sidebar-background: 22 20% 10%;
+    --sidebar-foreground: 38 25% 94%;
+    --sidebar-primary: 152 45% 58%;
+    --sidebar-primary-foreground: 22 20% 10%;
+    --sidebar-accent: 22 16% 20%;
+    --sidebar-accent-foreground: 38 25% 94%;
+    --sidebar-border: 22 14% 28%;
+    --sidebar-ring: 195 48% 63%;
+  }
+  * { @apply border-border; }
+  html { scroll-behavior: smooth; }
+  body { @apply bg-background text-foreground; font-family: var(--font-sans); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  h1, h2, h3, h4 { font-family: var(--font-display); text-wrap: balance; }
+  h1 { line-height: 1.08; }
+  p { text-wrap: pretty; }
+  ::selection { background: hsl(var(--primary) / .18); color: hsl(var(--foreground)); }
+}
+@layer components {
+  .field { @apply min-h-12 w-full rounded-lg border border-input bg-card px-4 text-base text-foreground outline-none transition focus-visible:ring-2 focus-visible:ring-ring; }
+  .field-label { @apply mb-2 block text-sm font-semibold text-foreground; }
+  .action-primary { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-primary px-5 font-semibold text-primary-foreground transition hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring; }
+  .action-secondary { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-border bg-card px-5 font-semibold text-foreground transition hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring; }
+}
