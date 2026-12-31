@@ -5,8 +5,8 @@ Built with **[Chantan](https://chantan.studio)** — describe what you want, the
 ## Project info
 
 - **Edit this project:** [open it in Chantan](https://chantan.studio/dashboard/project/ca04fe0a-e0ce-4f2d-9b5c-9f3b4f00f78f)
-- **Live site:** not published yet — open the project in Chantan and press **Publish**
-- **Repository:** `homehub` (private)
+- **Live site:** [my-app-ca04.chantan.one](https://my-app-ca04.chantan.one)
+- **Repository:** `okechimaduabuchi94-png/homehub` (private)
 
 ## How do I change this app?
 
@@ -22,7 +22,7 @@ You need [Node.js](https://nodejs.org) installed. Then:
 
 ```bash
 # 1. Clone this repository
-git clone https://github.com/<your-username>/homehub.git
+git clone https://github.com/okechimaduabuchi94-png/homehub.git
 
 # 2. Go into the folder
 cd homehub
